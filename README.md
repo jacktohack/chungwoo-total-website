@@ -1,18 +1,18 @@
 # CHUNGWOO TOTAL - Company Website
 
-(주)청우토탈 회사 소개 웹사이트
+Official website for CHUNGWOO TOTAL Co., Ltd. — a plant civil & structural engineering firm based in Seoul, Korea.
 
 ## Overview
 
-플랜트 토목·구조 설계 전문 엔지니어링 기업 청우토탈의 정적 웹사이트입니다.
+A single-page responsive website showcasing 30+ years of plant engineering expertise across petrochemical, power generation, and industrial/environmental sectors.
 
 ## Features
 
-- 원페이지 반응형 디자인
-- 다국어 지원 (한국어 / English / 日本語 / 中文)
-- 스크롤 애니메이션 (숫자 카운트업, fade-in)
-- 모바일 최적화
-- 서버 불필요 (정적 호스팅)
+- Single-page responsive design
+- Multi-language support (Korean / English / Japanese / Chinese)
+- Scroll animations (number count-up, fade-in)
+- Mobile-optimized
+- No server required (static hosting)
 
 ## Tech Stack
 
@@ -22,33 +22,32 @@
 
 ## Deploy
 
-정적 파일이므로 아래 서비스에 그대로 배포 가능:
+Static files — deploy to any of the following:
 
-- **Netlify**: 폴더 드래그앤드롭
 - **GitHub Pages**: Settings > Pages > main branch
-- **Cloudflare Pages**: Git 연동 자동 배포
+- **Netlify**: Drag & drop folder
+- **Cloudflare Pages**: Git auto-deploy
 
 ## Structure
 
 ```
-├── index.html          # 메인 페이지
-├── style.css           # 스타일시트
-├── script.js           # i18n + 애니메이션
+├── index.html          # Main page
+├── style.css           # Stylesheet
+├── script.js           # i18n + animations
 ├── lang/
-│   ├── ko.json         # 한국어
+│   ├── ko.json         # Korean
 │   ├── en.json         # English
-│   ├── ja.json         # 日本語
-│   └── zh.json         # 中文
-├── assets/             # 이미지 (추후 추가)
+│   ├── ja.json         # Japanese
+│   └── zh.json         # Chinese
+├── assets/             # Images (to be added)
 └── README.md
 ```
 
-## Development
+## Local Development
 
 ```bash
-# 로컬 미리보기
 python3 -m http.server 8888
-# http://localhost:8888 접속
+# Open http://localhost:8888
 ```
 
 ## License
