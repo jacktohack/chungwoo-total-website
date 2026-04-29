@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "about": "회사소개",
+    "business": "사업분야",
+    "capability": "설계역량",
+    "clients": "주요고객",
+    "global": "글로벌",
+    "contact": "문의하기"
+  },
+  "hero": {
+    "subtitle": "Civil & Structural Engineering",
+    "title": "30년의 설계가 만든<br>새로운 시작",
+    "desc": "대한민국 주요 EPC와 함께한 플랜트 토목·구조 설계 전문 기업",
+    "btn": "자세히 보기"
+  },
+  "numbers": {
+    "n1_suffix": "년+",
+    "n1_label": "대표 경력",
+    "n2_suffix": "+",
+    "n2_label": "수행 프로젝트",
+    "n3_suffix": "개국+",
+    "n3_label": "글로벌 실적",
+    "n4_suffix": "개사",
+    "n4_label": "국내 대형 EPC 협력"
+  },
+  "about": {
+    "tag": "ABOUT US",
+    "title": "회사소개",
+    "lead": "<strong>(주)청우토탈</strong>은 플랜트 토목·구조 설계 분야에서 30년 이상의 경험을 보유한 전문 엔지니어링 기업입니다.",
+    "p1": "청우컨설턴트(1993~)의 기술과 경험을 계승하여 2023년 새롭게 출발한 청우토탈은, 석유화학·발전·산업환경 플랜트의 토목 및 철골 구조 설계를 수행합니다.",
+    "p2": "미국 PE 자격을 보유한 대표이사를 필두로, 특급·고급 기술자 중심의 정예 엔지니어링 팀이 국내외 대형 프로젝트를 성공적으로 수행하고 있습니다.",
+    "download": "회사소개서 다운로드 (PDF)",
+    "info": {
+      "company": "(주)청우토탈",
+      "ceo": "변홍기 (미국 PE, 토목기사)",
+      "established": "2023년 8월 1일",
+      "predecessor": "청우컨설턴트 (1993~)",
+      "registration": "110111-8670667",
+      "field": "토질 및 기초 외 1",
+      "address": "서울 영등포구 선유로 13길 25<br>에이스하이테크시티2 1003호"
+    },
+    "labels": {
+      "company": "업체명",
+      "ceo": "대표이사",
+      "established": "설립일",
+      "predecessor": "전신",
+      "registration": "신고번호",
+      "field": "분야",
+      "address": "소재지"
+    }
+  },
+  "business": {
+    "tag": "BUSINESS",
+    "title": "사업분야",
+    "petrochem": { "title": "석유화학 PLANT", "count": "50+ 프로젝트", "desc": "사우디 Aramco FGIP, 여수 LG화학 ABS, 말레이시아 NBL, 멕시코 Dos Bocas 등 글로벌 석유화학 플랜트 토목상세설계" },
+    "power": { "title": "발전 PLANT", "count": "20+ 프로젝트", "desc": "청주 Hynix CHP, 필리핀 SBPL 500MW, 서울복합 연료전지 등 화력·복합·신재생 발전 플랜트 토목설계" },
+    "industrial": { "title": "산업·환경", "count": "15+ 프로젝트", "desc": "삼성전자 평택 정수장, SK 헝가리 배터리, LNG 터미널 등 반도체·배터리·가스 인프라 설계" }
+  },
+  "capability": { "tag": "CAPABILITY", "title": "설계역량", "software_title": "주요 해석 소프트웨어" },
+  "clients": { "tag": "CLIENTS", "title": "주요 고객사", "desc": "대한민국 주요 EPC 기업과 함께합니다" },
+  "global": { "tag": "GLOBAL", "title": "글로벌 네트워크", "desc": "서울 본사 + 중국 법인 체제로 전 세계 프로젝트를 수행합니다", "hq": "서울 본사", "hq_addr": "서울 영등포구 선유로 13길 25<br>에이스하이테크시티2 1003호", "sub": "중국 법인", "sub_desc": "3D Modeling & Steel Structure<br>TEKLA 전문 인력 운용", "countries_title": "프로젝트 수행국" },
+  "team": { "tag": "TEAM", "title": "기술인력", "senior": "특급기술자", "advanced": "고급기술자", "intermediate": "중급기술자", "highlight": "<strong>특급·고급 비율 63%</strong> — 경력 20년 이상 시니어 엔지니어 중심의 정예 조직" },
+  "contact": { "tag": "CONTACT", "title": "오시는 길", "address_label": "주소", "address": "서울 영등포구 선유로 13길 25<br>에이스하이테크시티2 1003호", "address_note": "2호선 문래역 3번출구 도보 10분", "contact_label": "연락처" },
+  "footer": { "company_info": "(주)청우토탈 | 대표이사 변홍기", "address": "서울 영등포구 선유로 13길 25 에이스하이테크시티2 1003호", "contact": "TEL 02-6972-1300 | FAX 02-2257-8100 | chungcon@chol.com" }
+}

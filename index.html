@@ -17,16 +17,22 @@
             <a href="#" class="nav-logo">
                 <span class="logo-main">CHUNGWOO TOTAL</span>
             </a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-btn active" data-lang="ko">KO</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="ja">JA</button>
+                <button class="lang-btn" data-lang="zh">ZH</button>
+            </div>
             <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
                 <span></span><span></span><span></span>
             </button>
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#about">회사소개</a></li>
-                <li><a href="#business">사업분야</a></li>
-                <li><a href="#capability">설계역량</a></li>
-                <li><a href="#clients">주요고객</a></li>
-                <li><a href="#global">글로벌</a></li>
-                <li><a href="#contact" class="nav-cta">문의하기</a></li>
+                <li><a href="#about" data-i18n="nav.about">회사소개</a></li>
+                <li><a href="#business" data-i18n="nav.business">사업분야</a></li>
+                <li><a href="#capability" data-i18n="nav.capability">설계역량</a></li>
+                <li><a href="#clients" data-i18n="nav.clients">주요고객</a></li>
+                <li><a href="#global" data-i18n="nav.global">글로벌</a></li>
+                <li><a href="#contact" class="nav-cta" data-i18n="nav.contact">문의하기</a></li>
             </ul>
         </div>
     </nav>
@@ -35,10 +41,10 @@
     <section class="hero" id="hero">
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <p class="hero-subtitle">Civil & Structural Engineering</p>
-            <h1 class="hero-title">30년의 설계가 만든<br>새로운 시작</h1>
-            <p class="hero-desc">대한민국 주요 EPC와 함께한 플랜트 토목·구조 설계 전문 기업</p>
-            <a href="#about" class="hero-btn">자세히 보기</a>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Civil & Structural Engineering</p>
+            <h1 class="hero-title" data-i18n-html="hero.title">30년의 설계가 만든<br>새로운 시작</h1>
+            <p class="hero-desc" data-i18n="hero.desc">대한민국 주요 EPC와 함께한 플랜트 토목·구조 설계 전문 기업</p>
+            <a href="#about" class="hero-btn" data-i18n="hero.btn">자세히 보기</a>
         </div>
         <div class="hero-scroll">
             <span>SCROLL</span>
@@ -52,23 +58,23 @@
             <div class="numbers-grid">
                 <div class="number-item">
                     <span class="number-value" data-target="40">0</span>
-                    <span class="number-suffix">년+</span>
-                    <p class="number-label">대표 경력</p>
+                    <span class="number-suffix" data-i18n="numbers.n1_suffix">년+</span>
+                    <p class="number-label" data-i18n="numbers.n1_label">대표 경력</p>
                 </div>
                 <div class="number-item">
                     <span class="number-value" data-target="100">0</span>
-                    <span class="number-suffix">+</span>
-                    <p class="number-label">수행 프로젝트</p>
+                    <span class="number-suffix" data-i18n="numbers.n2_suffix">+</span>
+                    <p class="number-label" data-i18n="numbers.n2_label">수행 프로젝트</p>
                 </div>
                 <div class="number-item">
                     <span class="number-value" data-target="20">0</span>
-                    <span class="number-suffix">개국+</span>
-                    <p class="number-label">글로벌 실적</p>
+                    <span class="number-suffix" data-i18n="numbers.n3_suffix">개국+</span>
+                    <p class="number-label" data-i18n="numbers.n3_label">글로벌 실적</p>
                 </div>
                 <div class="number-item">
                     <span class="number-value" data-target="8">0</span>
-                    <span class="number-suffix">개사</span>
-                    <p class="number-label">국내 대형 EPC 협력</p>
+                    <span class="number-suffix" data-i18n="numbers.n4_suffix">개사</span>
+                    <p class="number-label" data-i18n="numbers.n4_label">국내 대형 EPC 협력</p>
                 </div>
             </div>
         </div>

@@ -379,3 +379,24 @@ body {
     .team-grid { gap: 20px; }
     .team-bar { width: 60px; }
 }
+
+/* ===== Language Switcher ===== */
+.lang-switcher {
+    display: flex; gap: 4px; margin-right: 16px;
+}
+.lang-btn {
+    font-family: var(--font-en); font-size: 0.7rem; font-weight: 600;
+    padding: 4px 8px; border: 1px solid rgba(255,255,255,0.3);
+    background: transparent; color: rgba(255,255,255,0.6);
+    border-radius: 4px; cursor: pointer; transition: var(--transition);
+    letter-spacing: 0.5px;
+}
+.lang-btn:hover { border-color: rgba(255,255,255,0.6); color: var(--white); }
+.lang-btn.active {
+    background: var(--orange); border-color: var(--orange); color: var(--white);
+}
+
+@media (max-width: 768px) {
+    .lang-switcher { margin-right: 12px; }
+    .lang-btn { padding: 3px 6px; font-size: 0.65rem; }
+}
