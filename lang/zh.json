@@ -1,0 +1,13 @@
+{
+  "nav": { "about": "公司简介", "business": "业务领域", "capability": "设计能力", "clients": "主要客户", "global": "全球网络", "contact": "联系我们" },
+  "hero": { "subtitle": "Civil & Structural Engineering", "title": "30年设计经验<br>全新起航", "desc": "与韩国主要EPC企业携手合作的工厂土木·结构设计专业企业", "btn": "了解更多" },
+  "numbers": { "n1_suffix": "年+", "n1_label": "代表经历", "n2_suffix": "+", "n2_label": "执行项目", "n3_suffix": "国+", "n3_label": "全球业绩", "n4_suffix": "家", "n4_label": "大型EPC合作" },
+  "about": { "tag": "ABOUT US", "title": "公司简介", "lead": "<strong>清宇TOTAL株式会社</strong>是在工厂土木·结构设计领域拥有30年以上经验的专业工程企业。", "p1": "继承清宇咨询（1993年~）的技术和经验，清宇TOTAL于2023年全新成立，专注于石油化工·发电·产业环境工厂的土木及钢结构设计。", "p2": "以持有美国PE资格的代表理事为首，以特级·高级技术人员为核心的精英工程团队成功执行国内外大型项目。", "download": "下载公司简介 (PDF)", "info": { "company": "清宇TOTAL株式会社", "ceo": "卞弘基（美国PE、土木工程师）", "established": "2023年8月1日", "predecessor": "清宇咨询 (1993~)", "registration": "110111-8670667", "field": "土质及基础 外1", "address": "首尔市永登浦区仙游路13街25号<br>Ace Hi-Tech City 2 1003室" }, "labels": { "company": "公司名称", "ceo": "代表理事", "established": "成立日期", "predecessor": "前身", "registration": "申报编号", "field": "领域", "address": "地址" } },
+  "business": { "tag": "BUSINESS", "title": "业务领域", "petrochem": { "title": "石油化工工厂", "count": "50+项目", "desc": "沙特Aramco FGIP、丽水LG化学ABS、马来西亚NBL、墨西哥Dos Bocas等全球石油化工工厂土木详细设计" }, "power": { "title": "发电工厂", "count": "20+项目", "desc": "清州Hynix CHP、菲律宾SBPL 500MW、首尔复合燃料电池等火力·联合·新能源发电工厂" }, "industrial": { "title": "产业·环境", "count": "15+项目", "desc": "三星电子平泽净水厂、SK匈牙利电池、LNG终端等半导体·电池·燃气基础设施设计" } },
+  "capability": { "tag": "CAPABILITY", "title": "设计能力", "software_title": "主要分析软件" },
+  "clients": { "tag": "CLIENTS", "title": "主要客户", "desc": "与韩国主要EPC企业携手并进" },
+  "global": { "tag": "GLOBAL", "title": "全球网络", "desc": "通过首尔总部+中国法人体制执行全球项目", "hq": "首尔总部", "hq_addr": "首尔市永登浦区仙游路13街25号<br>Ace Hi-Tech City 2 1003室", "sub": "中国法人", "sub_desc": "3D建模 & 钢结构<br>TEKLA专业人才运营", "countries_title": "项目执行国" },
+  "team": { "tag": "TEAM", "title": "技术人才", "senior": "特级技术人员", "advanced": "高级技术人员", "intermediate": "中级技术人员", "highlight": "<strong>特级·高级比例63%</strong> — 以20年以上经验的资深工程师为核心的精英组织" },
+  "contact": { "tag": "CONTACT", "title": "交通指南", "address_label": "地址", "address": "首尔市永登浦区仙游路13街25号<br>Ace Hi-Tech City 2 1003室", "address_note": "2号线文来站3号出口 步行10分钟", "contact_label": "联系方式" },
+  "footer": { "company_info": "清宇TOTAL株式会社 | 代表理事 卞弘基", "address": "首尔市永登浦区仙游路13街25号 Ace Hi-Tech City 2 1003室", "contact": "TEL +82-2-6972-1300 | FAX +82-2-2257-8100 | chungcon@chol.com" }
+}

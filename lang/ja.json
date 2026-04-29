@@ -1,0 +1,112 @@
+{
+  "nav": {
+    "about": "会社紹介",
+    "business": "事業分野",
+    "capability": "設計力",
+    "clients": "主要顧客",
+    "global": "グローバル",
+    "contact": "お問い合わせ"
+  },
+  "hero": {
+    "subtitle": "Civil & Structural Engineering",
+    "title": "30年の設計が創る<br>新たな出発",
+    "desc": "韓国主要EPCと共に歩むプラント土木・構造設計専門企業",
+    "btn": "詳しく見る"
+  },
+  "numbers": {
+    "n1_suffix": "年+",
+    "n1_label": "代表経歴",
+    "n2_suffix": "+",
+    "n2_label": "遂行プロジェクト",
+    "n3_suffix": "ヶ国+",
+    "n3_label": "グローバル実績",
+    "n4_suffix": "社",
+    "n4_label": "大手EPC協力"
+  },
+  "about": {
+    "tag": "ABOUT US",
+    "title": "会社紹介",
+    "lead": "<strong>(株)チョンウトータル</strong>は、プラント土木・構造設計分野で30年以上の経験を持つ専門エンジニアリング企業です。",
+    "p1": "チョンウコンサルタント（1993年～）の技術と経験を継承し、2023年に新たに設立されたチョンウトータルは、石油化学・発電・産業環境プラントの土木および鉄骨構造設計を行っています。",
+    "p2": "米国PE資格を持つ代表取締役を筆頭に、特級・高級技術者中心の精鋭エンジニアリングチームが国内外の大型プロジェクトを成功裏に遂行しています。",
+    "download": "会社案内ダウンロード (PDF)",
+    "info": {
+      "company": "(株)チョンウトータル",
+      "ceo": "卞弘基（米国PE、土木技師）",
+      "established": "2023年8月1日",
+      "predecessor": "チョンウコンサルタント (1993~)",
+      "registration": "110111-8670667",
+      "field": "土質及び基礎 他1",
+      "address": "ソウル市永登浦区仙遊路13ギル25<br>エースハイテクシティ2 1003号"
+    },
+    "labels": {
+      "company": "社名",
+      "ceo": "代表取締役",
+      "established": "設立日",
+      "predecessor": "前身",
+      "registration": "届出番号",
+      "field": "分野",
+      "address": "所在地"
+    }
+  },
+  "business": {
+    "tag": "BUSINESS",
+    "title": "事業分野",
+    "petrochem": {
+      "title": "石油化学プラント",
+      "count": "50+プロジェクト",
+      "desc": "サウジAramco FGIP、麗水LG化学ABS、マレーシアNBL、メキシコDos Bocas等グローバル石油化学プラント土木詳細設計"
+    },
+    "power": {
+      "title": "発電プラント",
+      "count": "20+プロジェクト",
+      "desc": "清州Hynix CHP、フィリピンSBPL 500MW、ソウル複合燃料電池等火力・複合・再生可能エネルギー発電プラント"
+    },
+    "industrial": {
+      "title": "産業・環境",
+      "count": "15+プロジェクト",
+      "desc": "サムスン電子平沢浄水場、SKハンガリーバッテリー、LNGターミナル等半導体・バッテリー・ガスインフラ設計"
+    }
+  },
+  "capability": {
+    "tag": "CAPABILITY",
+    "title": "設計力",
+    "software_title": "主要解析ソフトウェア"
+  },
+  "clients": {
+    "tag": "CLIENTS",
+    "title": "主要顧客",
+    "desc": "韓国主要EPC企業と共に歩みます"
+  },
+  "global": {
+    "tag": "GLOBAL",
+    "title": "グローバルネットワーク",
+    "desc": "ソウル本社＋中国法人体制で世界中のプロジェクトを遂行",
+    "hq": "ソウル本社",
+    "hq_addr": "ソウル市永登浦区仙遊路13ギル25<br>エースハイテクシティ2 1003号",
+    "sub": "中国法人",
+    "sub_desc": "3Dモデリング＆鉄骨構造<br>TEKLA専門人材運用",
+    "countries_title": "プロジェクト遂行国"
+  },
+  "team": {
+    "tag": "TEAM",
+    "title": "技術人材",
+    "senior": "特級技術者",
+    "advanced": "高級技術者",
+    "intermediate": "中級技術者",
+    "highlight": "<strong>特級・高級比率63%</strong> — 経験20年以上のシニアエンジニア中心の精鋭組織"
+  },
+  "contact": {
+    "tag": "CONTACT",
+    "title": "アクセス",
+    "address_label": "住所",
+    "address": "ソウル市永登浦区仙遊路13ギル25<br>エースハイテクシティ2 1003号",
+    "address_note": "2号線ムルレ駅3番出口 徒歩10分",
+    "contact_label": "連絡先"
+  },
+  "footer": {
+    "company_info": "(株)チョンウトータル | 代表取締役 卞弘基",
+    "address": "ソウル市永登浦区仙遊路13ギル25 エースハイテクシティ2 1003号",
+    "contact": "TEL +82-2-6972-1300 | FAX +82-2-2257-8100 | chungcon@chol.com"
+  }
+}
